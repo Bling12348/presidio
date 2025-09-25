@@ -1,0 +1,11 @@
+new check
+origin	https://github.com/Bling12348/presidio.git (fetch)
+origin	https://github.com/Bling12348/presidio.git (push)
+0
+text: My name is Bling12348, Bling12348
+items:
+[
+    {'start': 23, 'end': 33, 'entity_type': 'PERSON', 'text': 'Bling12348', 'operator': 'replace'},
+    {'start': 11, 'end': 21, 'entity_type': 'PERSON', 'text': 'Bling12348', 'operator': 'replace'}
+]
+
